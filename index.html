@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack — 3D Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- HERO -->
+    <section id="hero">
+        <nav id="navbar">
+            <a href="#about">About</a>
+            
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="hero-title-wrap">
+            <h1 class="main-title hero-heading" id="heroTitle">Hi, i&apos;m Archi</h1>
+        </div>
+        <div class="hero-bottom">
+            <p class="hero-desc" id="heroDesc"></p>
+            <a href="#contact" class="contact-btn" id="heroBtn">Contact Me</a>
+        </div>
+        <div class="portrait-wrap" id="portrait">
+            <img src="archi_avatar_nobg.png"
+                alt="Jack - 3D Creator" loading="eager">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <img class="deco deco-tl" id="deco1"
+            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png"
+            alt="">
+        <img class="deco deco-bl" id="deco2"
+            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png"
+            alt="">
+        <img class="deco deco-tr" id="deco3"
+            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png"
+            alt="">
+        <img class="deco deco-br" id="deco4"
+            src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png"
+            alt="">
+        <div class="about-inner">
+            <h2 class="about-title hero-heading fade-up" id="aboutTitle">About me</h2>
+            <p class="about-text" id="aboutText"></p>
+            <a href="#contact" class="contact-btn" id="aboutBtn"
+                style="opacity:0;transform:translateY(20px);transition:opacity 0.7s 0.2s,transform 0.7s 0.2s,box-shadow 0.2s">Contact
+                Me</a>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2 class="projects-title hero-heading fade-up">Project</h2>
+        <div class="cards-stack">
+
+            <!-- Card 1 -->
+            <div class="card-sticky-wrap">
+                <div class="project-card" id="card0" style="top:96px">
+                    <div class="card-top">
+                        <div class="card-num hero-heading">01</div>
+                        <div class="card-meta">
+                            <div class="card-category">Project</div>
+                            <div class="card-name">Eventopia</div>
+                        </div>
+                        <button class="live-btn"><a href ="https://eventopia-backend-eight.vercel.app/">Live Project</a></button>
+                    </div>
+                    <div class="card-images">
+                        <div class="col-left">
+                            <img class="img-sm"
+                                src="project1.png"
+                                alt="Nextlevel Studio 1" loading="lazy">
+                            <img class="img-sm2"
+                                src="image.png"
+                                alt="Nextlevel Studio 2" loading="lazy">
+                        </div>
+                        <img class="img-tall"
+                            src="project2.png"
+                            alt="Nextlevel Studio 3" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <!-- <div class="card-sticky-wrap">
+                <div class="project-card" id="card1" style="top:124px">
+                    <div class="card-top">
+                        <div class="card-num hero-heading">02</div>
+                        <div class="card-meta">
+                            <div class="card-category">Project</div>
+                            <div class="card-name">Vibra</div>
+                        </div>
+                        <button class="live-btn"><a href="https://vibechat-frontend.vercel.app/">Live Project</a></button>
+                    </div>
+                    <div class="card-images">
+                        <div class="col-left">
+                            <img class="img-sm"
+                                src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055654_911201c5-36d9-4bc6-bac7-331adfce159f.png&w=1280&q=85"
+                                alt="Aura Brand 1" loading="lazy">
+                            <img class="img-sm2"
+                                src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055723_5ceda0b8-d9c2-4665-b2e3-83ba19ba76d1.png&w=1280&q=85"
+                                alt="Aura Brand 2" loading="lazy">
+                        </div>
+                        <img class="img-tall"
+                            src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055753_adc5dcbd-a8e6-49c0-b43a-9b030d835cea.png&w=1280&q=85"
+                            alt="Aura Brand 3" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <!-- <div class="card-sticky-wrap">
+                <div class="project-card" id="card2" style="top:152px">
+                    <div class="card-top">
+                        <div class="card-num hero-heading">03</div>
+                        <div class="card-meta">
+                            <div class="card-category">Client</div>
+                            <div class="card-name">Solaris Digital</div>
+                        </div>
+                        <button class="live-btn">Live Project</button>
+                    </div>
+                    <div class="card-images">
+                        <div class="col-left">
+                            <img class="img-sm"
+                                src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055759_963cfb0b-4bd1-4b0f-9d0a-09bd6cf95b2f.png&w=1280&q=85"
+                                alt="Solaris 1" loading="lazy">
+                            <img class="img-sm2"
+                                src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_060108_438f781a-9846-4dcc-89ab-c4e6cb830f5b.png&w=1280&q=85"
+                                alt="Solaris 2" loading="lazy">
+                        </div>
+                        <img class="img-tall"
+                            src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260412_055818_9d062121-ad7e-46b9-999a-1a6a692ef1ee.png&w=1280&q=85"
+                            alt="Solaris 3" loading="lazy">
+                    </div>
+                </div>
+            </div> --> -->
+        </div>
+    </section>
+
+    <!-- CONTACT FOOTER -->
+    <section id="contact" style="background:#0C0C0C;padding:clamp(60px,10vw,140px) 40px;text-align:center">
+        <p style="font-size:clamp(0.8rem,1.2vw,1rem);font-weight:300;letter-spacing:0.2em;text-transform:uppercase;opacity:0.5;margin-bottom:24px"
+            class="fade-up">Let's work together</p>
+        <h2 style="font-size:clamp(2.5rem,9vw,120px);font-weight:900;text-transform:uppercase;letter-spacing:-0.02em;line-height:0.9;margin-bottom:clamp(40px,6vw,80px)"
+            class="hero-heading fade-up">Get in touch</h2>
+        <a href="mailto:jack@example.com" class="contact-btn"
+            style="opacity:1;transform:none;display:inline-block">Contact Me</a>
+    </section>
+
+    <script>
+        // --- Custom cursor ---
+        const cur = document.getElementById('cursor');
+        const ring = document.getElementById('cursor-ring');
+        let mx = 0, my = 0, rx = 0, ry = 0;
+        document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cur.style.left = mx + 'px'; cur.style.top = my + 'px' });
+        function animRing() { rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12; ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; requestAnimationFrame(animRing) }
+        animRing();
+        document.querySelectorAll('a,button').forEach(el => {
+            el.addEventListener('mouseenter', () => { cur.style.width = '20px'; cur.style.height = '20px'; cur.style.background = 'rgba(215,226,234,0.3)' });
+            el.addEventListener('mouseleave', () => { cur.style.width = '12px'; cur.style.height = '12px'; cur.style.background = '#D7E2EA' });
+        });
+
+        // --- Hero entrance ---
+        window.addEventListener('load', () => {
+            setTimeout(() => document.getElementById('navbar').classList.add('visible'), 100);
+            setTimeout(() => document.getElementById('heroTitle').classList.add('visible'), 250);
+            setTimeout(() => document.getElementById('heroDesc').classList.add('visible'), 450);
+            setTimeout(() => document.getElementById('heroBtn').classList.add('visible'), 600);
+            setTimeout(() => document.getElementById('portrait').classList.add('visible'), 700);
+        });
+
+        // --- Animated about text ---
+        const aboutRaw = "I build scalable, high-performance web applications with modern UI, clean architecture, and real-world impact.";
+        const aboutEl = document.getElementById('aboutText');
+        aboutRaw.split('').forEach(ch => {
+            const span = document.createElement('span');
+            span.className = 'char';
+            span.textContent = ch == ' ' ? '\u00A0' : ch;
+            aboutEl.appendChild(span);
+        });
+
+        // --- IntersectionObserver ---
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+            });
+        }, { rootMargin: '0px 0px -60px 0px', threshold: 0.1 });
+        document.querySelectorAll('.fade-up,.service-item,.deco').forEach(el => io.observe(el));
+
+        const aboutIO = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) { document.getElementById('aboutBtn').classList.add('visible'); aboutIO.unobserve(e.target); }
+            });
+        }, { threshold: 0.3 });
+        aboutIO.observe(document.getElementById('about'));
+
+        // --- Char scroll animation ---
+        function animChars() {
+            const chars = aboutEl.querySelectorAll('.char');
+            const rect = aboutEl.getBoundingClientRect();
+            const vh = window.innerHeight;
+            const progress = Math.min(1, Math.max(0, (vh * 0.8 - rect.top) / (rect.height + vh * 0.6)));
+            const litCount = Math.floor(progress * chars.length);
+            chars.forEach((c, i) => c.classList.toggle('lit', i < litCount));
+        }
+        window.addEventListener('scroll', animChars, { passive: true });
+        animChars();
+
+        // --- Sticky card scale ---
+        function updateCards() {
+            const cards = [document.getElementById('card0'), document.getElementById('card1'), document.getElementById('card2')];
+            const total = cards.length;
+            cards.forEach((card, i) => {
+                const rect = card.getBoundingClientRect();
+                const maxScale = 1 - (total - 1 - i) * 0.03;
+                if (rect.top <= card.offsetTop + 10) {
+                    const scrolledPast = Math.max(0, -rect.top + card.offsetTop);
+                    const scaleDown = Math.min((total - 1 - i) * 0.03, scrolledPast / 300 * (total - 1 - i) * 0.03);
+                    card.style.transform = `scale(${maxScale - scaleDown + ((total - 1 - i) * 0.03)})`;
+                } else {
+                    card.style.transform = `scale(${maxScale})`;
+                }
+            });
+        }
+        window.addEventListener('scroll', updateCards, { passive: true });
+
+        // --- Magnetic portrait ---
+        const portrait = document.getElementById('portrait');
+        let magnetActive = false;
+        document.addEventListener('mousemove', e => {
+            const rect = portrait.getBoundingClientRect();
+            const cx = rect.left + rect.width / 2;
+            const cy = rect.top + rect.height / 2;
+            const dist = Math.hypot(e.clientX - cx, e.clientY - cy);
+            if (dist < rect.width / 2 + 150) {
+                const dx = (e.clientX - cx) / 3;
+                const dy = (e.clientY - cy) / 3;
+                portrait.style.transition = 'transform 0.3s ease-out';
+                portrait.style.transform = `translateX(calc(-50% + ${dx}px)) translateY(${dy}px)`;
+                magnetActive = true;
+            } else if (magnetActive) {
+                portrait.style.transition = 'transform 0.6s ease-in-out';
+                portrait.style.transform = 'translateX(-50%) translateY(0)';
+                magnetActive = false;
+            }
+        });
+    </script>
+</body>
+
+</html>
